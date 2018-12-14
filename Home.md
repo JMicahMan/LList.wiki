@@ -47,6 +47,7 @@
         +*nextLink:nodeType<T>
 
   **linkedListIterator<T>**
+
         +linkedListIterator()
         +linkedListIterator(nodeType<T>*)
         +operator*():T
@@ -57,6 +58,7 @@
         -*current:nodeTypr<T>
 
 | **linkedListType<T>**
+
         #count:int
         #first:nodeType<T>*
         #last:nodeType<T>*
@@ -80,6 +82,7 @@
         -copyList(const linkedListType<T>&):void
 
   **LlistExtender**
+  
         + search(const Type&)const override:bool
         + insertFirst(const Type&) override:void
         + insertLast(const Type&) override:void
